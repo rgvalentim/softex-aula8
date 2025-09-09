@@ -1,0 +1,5 @@
+Imprimir o backlog
+imprimir valor, o que comprou, nome
+
+
+usar github, trello, 
